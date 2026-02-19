@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이다은 - 웹 명함</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card-container">
+    <article class="business-card">
+      <div class="card-inner">
+        <!-- 캐릭터 (여성, 상반신) -->
+        <div class="character-wrap">
+          <svg class="character" viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+            <!-- 상반신 베이스 (블레이저) -->
+            <path d="M 35 140 Q 30 165 40 195 L 45 255 L 155 255 L 160 195 Q 170 165 165 140 Q 160 120 150 115 L 50 115 Q 40 120 35 140 Z" fill="#3d4f6b" stroke="#2a3a52" stroke-width="1"/>
+            <!-- 블레이저 라펠 (왼쪽) -->
+            <path d="M 50 115 L 50 150 Q 65 145 80 138 L 85 125 L 75 118 Z" fill="#4a5f7d" stroke="#2a3a52" stroke-width="0.8"/>
+            <!-- 블레이저 라펠 (오른쪽) -->
+            <path d="M 150 115 L 150 150 Q 135 145 120 138 L 115 125 L 125 118 Z" fill="#4a5f7d" stroke="#2a3a52" stroke-width="0.8"/>
+            <!-- 블레이저 단추 -->
+            <circle cx="100" cy="175" r="2.5" fill="#5c6b80"/>
+            <circle cx="100" cy="195" r="2.5" fill="#5c6b80"/>
+            <circle cx="100" cy="215" r="2.5" fill="#5c6b80"/>
+            <!-- 블라우스 칼라 & 내부 (V넥) -->
+            <path d="M 75 118 L 85 125 L 100 120 L 115 125 L 125 118 L 100 130 Z" fill="#faf9f7" stroke="#e8e4e0" stroke-width="0.5"/>
+            <path d="M 85 125 L 100 135 L 115 125 L 110 210 L 90 210 Z" fill="#faf9f7" stroke="#e8e4e0" stroke-width="0.3"/>
+            <!-- 목 -->
+            <path d="M 75 95 L 85 115 L 115 115 L 125 95 Q 100 85 75 95 Z" fill="#F5E6D3"/>
+            <!-- 어깨~가슴 실루엣 -->
+            <path d="M 45 140 Q 50 165 55 195 L 145 195 Q 150 165 155 140" fill="none" stroke="#2a3a52" stroke-width="0.5" opacity="0.3"/>
+
+            <!-- 머리카락 (뒤쪽, 어깨까지) -->
+            <path d="M 40 55 Q 25 85 35 120 L 50 125 L 55 100 Q 50 70 60 45 Q 75 25 100 20 Q 125 25 140 45 Q 150 70 145 100 L 150 125 L 165 120 Q 175 85 160 55 Q 145 30 100 25 Q 55 30 40 55 Z" fill="#2d2a3e"/>
+            <!-- 머리카락 앞쪽 (레이어드) -->
+            <path d="M 60 50 Q 50 75 58 105 L 65 100 Q 62 80 72 60 Q 88 45 100 42 Q 112 45 128 60 Q 138 80 135 100 L 142 105 Q 150 75 140 50 Q 122 35 100 32 Q 78 35 60 50 Z" fill="#1f1d2e"/>
+            <path d="M 70 58 Q 62 82 68 102 L 100 98 L 132 102 Q 138 82 130 58 Q 115 45 100 42 Q 85 45 70 58 Z" fill="#252336"/>
+
+            <!-- 얼굴 -->
+            <ellipse cx="100" cy="92" rx="42" ry="48" fill="#F5E6D3"/>
+            <!-- 턱선 보정 -->
+            <path d="M 62 115 Q 75 130 100 132 Q 125 130 138 115" fill="#F5E6D3"/>
+
+            <!-- 눈썹 (부드러운 곡선, 여성스러운) -->
+            <path d="M 68 78 Q 78 74 90 77 Q 92 78 90 79 Q 78 76 68 79" stroke="#2d2a3e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 110 77 Q 122 74 132 78 Q 134 79 132 80 Q 122 76 110 80" stroke="#2d2a3e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- 눈 (디테일 - 속눈썹 느낌) -->
+            <ellipse class="eye" cx="82" cy="92" rx="7" ry="9" fill="#2d2a3e"/>
+            <ellipse class="eye" cx="118" cy="92" rx="7" ry="9" fill="#2d2a3e"/>
+            <!-- 눈 하이라이트 -->
+            <ellipse cx="84" cy="90" rx="2.5" ry="3" fill="#fff" opacity="0.9"/>
+            <ellipse cx="120" cy="90" rx="2.5" ry="3" fill="#fff" opacity="0.9"/>
+            <!-- 눈 아래 그림자 (소프트) -->
+            <path d="M 75 98 Q 82 101 89 98" stroke="#2d2a3e" stroke-width="1" fill="none" opacity="0.2"/>
+
+            <!-- 코 -->
+            <path d="M 100 88 L 100 105" stroke="#d4b8a8" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <path d="M 100 95 Q 102 98 100 100" stroke="#d4b8a8" stroke-width="0.8" fill="none" opacity="0.6"/>
+
+            <!-- 입 (은은한 미소) -->
+            <path d="M 88 112 Q 100 118 112 112" stroke="#c9a89a" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <path d="M 92 111 Q 100 114 108 111" fill="#e8b4a8" opacity="0.4"/>
+
+            <!-- 볼 (블러셔) -->
+            <ellipse cx="70" cy="108" rx="10" ry="6" fill="#E8C4A8" opacity="0.5"/>
+            <ellipse cx="130" cy="108" rx="10" ry="6" fill="#E8C4A8" opacity="0.5"/>
+
+            <!-- 귀 -->
+            <ellipse cx="60" cy="95" rx="4" ry="6" fill="#F5E6D3" stroke="#E8D4C4" stroke-width="0.5"/>
+            <ellipse cx="140" cy="95" rx="4" ry="6" fill="#F5E6D3" stroke="#E8D4C4" stroke-width="0.5"/>
+
+            <!-- 귀걸이 (작은 악세서리) -->
+            <circle cx="60" cy="98" r="1.5" fill="#c9b896"/>
+            <circle cx="140" cy="98" r="1.5" fill="#c9b896"/>
+          </svg>
+        </div>
+
+        <!-- 정보 영역 -->
+        <div class="info">
+          <h1 class="name">이다은</h1>
+          <p class="job">서비스 기획 및 사업개발</p>
+          <p class="tagline">사용자와 비즈니스의 가치를 연결합니다</p>
+          
+          <div class="contacts">
+            <a href="mailto:dhabc@gmail.com" class="contact-item contact-email">
+              <span class="icon">✉</span>
+              <span>dhabc@gmail.com</span>
+            </a>
+            <a href="tel:010-1111-2222" class="contact-item contact-phone">
+              <span class="icon">📞</span>
+              <span>010-1111-2222</span>
+            </a>
+            <a href="https://www.youtube.com/@ai-study" class="contact-item contact-youtube" target="_blank" rel="noopener noreferrer">
+              <span class="icon icon-youtube">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </span>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
